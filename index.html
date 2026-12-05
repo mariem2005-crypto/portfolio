@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mariem Trifi – Portfolio</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--tx:#161a2b;--mu:#5b6280;--ac:#4f46e5;--ac2:#06b6d4;--bd:#e3e6f2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1020;--card:#161a30;--tx:#eef0ff;--mu:#9aa2c7;--ac:#818cf8;--ac2:#22d3ee;--bd:#262b4a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1020;--card:#161a30;--tx:#eef0ff;--mu:#9aa2c7;--ac:#818cf8;--ac2:#22d3ee;--bd:#262b4a;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--ac);text-decoration:none}
+.w{max-width:1000px;margin:auto;padding:0 20px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--bd)}
+nav .w{display:flex;gap:18px;align-items:center;height:54px;overflow-x:auto;white-space:nowrap}
+nav b{margin-right:auto}nav a{color:var(--mu);font-size:14px}nav a:hover{color:var(--ac)}
+button{font:inherit;cursor:pointer}
+.ic{background:none;border:1px solid var(--bd);color:var(--tx);border-radius:8px;padding:4px 10px}
+.hero{padding:70px 0 40px}
+.tag{display:inline-block;border:1px solid var(--bd);background:var(--card);border-radius:99px;padding:4px 14px;font-size:13px;color:var(--mu)}
+h1{font-size:clamp(34px,7vw,60px);line-height:1.1;margin:16px 0}
+h1 span{background:linear-gradient(90deg,var(--ac),var(--ac2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mu);max-width:620px;font-size:18px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.b{padding:10px 18px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font-weight:600}
+.b.p{background:linear-gradient(90deg,var(--ac),var(--ac2));color:#fff;border:0}
+.term{margin-top:34px;background:#0b0e1c;color:#d7dcff;border-radius:14px;padding:16px;font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--bd)}
+.term .o{color:#9aa2c7;min-height:90px;white-space:pre-wrap}
+.term input{width:100%;background:none;border:0;border-top:1px solid #262b4a;color:#fff;font:inherit;padding:10px 0 0;outline:none}
+.hints{margin-top:8px;display:flex;gap:6px;flex-wrap:wrap}
+.hints button{background:#161a30;color:#9aa2c7;border:1px solid #262b4a;border-radius:6px;padding:2px 8px;font-size:12px}
+section{padding:46px 0}h2{font-size:28px;margin:0 0 6px}.sub{color:var(--mu);margin:0 0 24px}
+.g{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.c{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:20px;transition:.25s}
+.c:hover{transform:translateY(-4px);border-color:var(--ac)}
+.c h3{margin:0 0 6px;font-size:18px}.c p{margin:0 0 10px;color:var(--mu);font-size:15px}
+.chip{display:inline-block;font-size:12px;padding:2px 9px;border-radius:99px;background:color-mix(in srgb,var(--ac) 14%,transparent);color:var(--ac);margin:0 4px 4px 0}
+.f{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.f button{border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:99px;padding:5px 14px;font-size:14px}
+.f button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+.bar{margin:0 0 14px}.bar div{display:flex;justify-content:space-between;font-size:14px}
+.bar i{display:block;height:8px;border-radius:9px;background:var(--bd);overflow:hidden;margin-top:4px}
+.bar i u{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--ac),var(--ac2));transition:width 1.2s}
+.tl{border-left:2px solid var(--bd);padding-left:20px}.tl .c{margin-bottom:14px}
+.rv{opacity:0;transform:translateY(20px);transition:.7s}.rv.in{opacity:1;transform:none}
+footer{padding:40px 0;color:var(--mu);text-align:center;border-top:1px solid var(--bd)}
+.vid{max-width:760px;border-radius:16px;border:2px dashed var(--bd);background:var(--card);padding:12px;color:var(--mu);overflow:hidden}
+.vid video{display:block;width:100%;height:auto;max-height:80vh;object-fit:contain;background:#000;border-radius:10px;margin:0 auto}
+@media print{nav,.term,.cta,.f{display:none}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav><div class="w"><b>&lt;/&gt; Portfolio</b><a href="#apropos">À propos</a><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a><a href="#documents">Documents</a><a href="#video">CV vidéo</a><a href="#contact">Contact</a><button class="ic" id="th" aria-label="Changer de thème">◐</button></div></nav>
+
+<header class="hero"><div class="w">
+<span class="tag">🎓 Licence Informatique &amp; Multimédia · ISITCom Sousse · Disponible pour un stage</span>
+<h1>Bonjour, je suis <span>Mariem Trifi</span>,<br>développeur web &amp; logiciel.</h1>
+<p class="lead">Je conçois des applications web et logicielles claires, utiles et soignées, de la maquette jusqu’à l’API. Curieux, rigoureux, et toujours en train d’apprendre.</p>
+<div class="cta"><a class="b p" href="#projets">Voir mes projets</a><a class="b" href="#contact">Me contacter</a><button class="b" onclick="window.print()">Télécharger en PDF</button></div>
+<div class="term" aria-label="Terminal interactif"><div class="o" id="out">Bienvenue ! Tapez une commande ou cliquez sur une suggestion.</div>
+<input id="in" placeholder="> tapez « help »" autocomplete="off">
+<div class="hints" id="hints"></div></div>
+</div></header>
+
+<section id="apropos"><div class="w rv"><h2>À propos</h2><p class="sub">Étudiant en 3e année de Licence en Informatique et Multimédia.</p>
+<p>J’aime relier le design et le code : transformer une maquette Figma en interface Angular, structurer une base de données, exposer une API REST. J’ai déjà travaillé en équipe via Git/GitHub et réalisé un stage de 2 mois en entreprise. Je recherche un stage où je pourrai contribuer à de vrais produits et progresser aux côtés d’une équipe technique. Langues : arabe, français et anglais (courant). Vie associative : SOS Club (assistance événements) et Arscii Club (membre active).</p></div></section>
+
+<section id="projets"><div class="w"><div class="rv"><h2>Projets</h2><p class="sub">Filtrez par technologie.</p>
+<div class="f" id="flt"></div></div><div class="g" id="pj"></div></div></section>
+
+<section id="competences"><div class="w rv"><h2>Compétences</h2><p class="sub">Les barres reflètent mon aisance actuelle, en évolution constante.</p>
+<div class="g" id="sk"></div></div></section>
+
+<section id="parcours"><div class="w rv"><h2>Parcours</h2><p class="sub">Formation et expérience.</p><div class="tl">
+<div class="c"><h3>Stage d’été · ETC Kairouan</h3><p>2 mois. Développement d’un espace client avec Angular et Flask : participation au frontend et à la conception, code versionné sur Git.</p><span class="chip">Angular</span><span class="chip">Flask</span><span class="chip">Git</span></div>
+<div class="c"><h3>Licence Informatique &amp; Multimédia · ISITCom Sousse</h3><p>3e année. Web, Java, C++, bases de données SQL et NoSQL. Prochaine étape : Spring Boot.</p></div>
+</div></div></section>
+
+<section id="documents"><div class="w rv"><h2>Mes documents</h2><p class="sub">Mon CV et ma lettre de motivation, à consulter en ligne.</p>
+<div class="g"><div class="c"><h3>📄 Mon CV</h3><p>Formation, stage, compétences, projets académiques et vie associative.</p><a class="b p" href="file:///C:/Users/Administrator/Downloads/CV-TrifiMariem.pdf%20(1).pdf" target="_blank" rel="noopener">Ouvrir le CV (PDF)</a></div>
+<div class="c"><h3>✉ Ma lettre de motivation</h3><p>Candidature au stage de fin d’études (PFE).</p><a class="b p" href="file:///C:/Users/Administrator/Downloads/lettre%20de%20motivation.pdf" target="_blank" rel="noopener">Ouvrir la lettre (PDF)</a></div></div></div></section>
+
+<section id="video"><div class="w rv"><h2>Mon CV vidéo</h2><p class="sub">Une présentation en quelques minutes.</p>
+<div class="vid" id="vid"><div><div class="pl">▶</div><video controls preload="metadata" src="cv_vd.mp4"></video></div></div></div></section>
+
+<section id="contact"><div class="w rv"><h2>Contact</h2><p class="sub">Parlons de votre prochain projet ou stage.</p>
+<div class="cta"><a class="b p" href="mailto:trifimariem88@gmail.com">✉ trifimariem88@gmail.com</a><a class="b" href="https://github.com/mariem2005-crypto" target="_blank" rel="noopener">GitHub</a><a class="b" href="https://www.linkedin.com/in/trifi-mariem-4b36b7392/" target="_blank" rel="noopener">LinkedIn</a><a class="b" href="tel:+21656513351">📞 +216 56 51 33 51</a></div></div></section>
+<footer>© 2026 Mariem Trifi · Portfolio</footer>
+
+<script>
+var P=[
+["Vindora","Application web d’objets perdus/trouvés, réalisée en équipe via GitHub. Citée dans ma candidature de stage.",["HTML","CSS","JavaScript","Firebase"]],
+["Espace client · ETC","Espace client réalisé pendant mon stage : frontend et conception.",["Angular","Flask","Git"]],
+["TaskFlow","Application de gestion de tâches : statistiques, ajout, filtres et liste, d’après une maquette.",["Angular","TypeScript"]],
+["Boutique « forma. »","Page d’accueil d’une boutique en ligne intégrée depuis une maquette Figma.",["Angular","Figma","CSS"]],
+["Gestion de produits","API REST avec Swagger et pages Thymeleaf, base MySQL.",["Spring Boot","MySQL","Java"]],
+["Gestion produits · HttpClient","Service Angular consommant une API simulée avec json-server.",["Angular","HttpClient"]],
+["Gestion des tâches (To-Do)","Application desktop pour ajouter, modifier, supprimer et gérer des tâches, avec interface graphique.",["Java","Swing","MySQL","JDBC"]],
+["Assistant IA des études","Site web pour organiser examens, devoirs et échéances, avec un chatbot pour les événements et rappels.",["Web","Chatbot"]]];
+var S=[["HTML / CSS",90],["JavaScript",80],["Angular",78],["Java",75],["SQL",75],["C++",65],["MongoDB",70],["Firebase",70]];
+var tags=["Tous"],cur="Tous";
+P.forEach(function(p){p[2].forEach(function(t){if(tags.indexOf(t)<0)tags.push(t)})});
+function draw(){var f=document.getElementById("flt");f.innerHTML="";
+tags.forEach(function(t){var b=document.createElement("button");b.textContent=t;if(t===cur)b.className="on";b.onclick=function(){cur=t;draw()};f.appendChild(b)});
+var g=document.getElementById("pj");g.innerHTML="";
+P.filter(function(p){return cur==="Tous"||p[2].indexOf(cur)>-1}).forEach(function(p){var d=document.createElement("div");d.className="c";d.innerHTML="<h3></h3><p></p>";d.firstChild.textContent=p[0];d.children[1].textContent=p[1];p[2].forEach(function(t){var s=document.createElement("span");s.className="chip";s.textContent=t;d.appendChild(s)});g.appendChild(d)})}
+draw();
+var sk=document.getElementById("sk");S.forEach(function(s){var d=document.createElement("div");d.className="bar";d.innerHTML="<div><span>"+s[0]+"</span><span>"+s[1]+"%</span></div><i><u data-w='"+s[1]+"'></u></i>";sk.appendChild(d)});
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");x.target.querySelectorAll("u").forEach(function(u){u.style.width=u.dataset.w+"%"})}})},{threshold:.15});
+document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
+var C={help:"Commandes : about, projets, skills, stage, contact",about:"Étudiant en 3e année d’Informatique et Multimédia (ISITCom Sousse). Web, Java, bases de données.",projets:"Vindora · Espace client ETC · TaskFlow · forma. · Gestion de produits… voir la section Projets.",skills:"HTML, CSS, JavaScript, Angular, Java, C++, SQL, MongoDB, Firebase.",stage:"Je recherche un stage. Écrivez-moi via la section Contact !",contact:"✉ trifimariem88@gmail.com"};
+var out=document.getElementById("out"),inp=document.getElementById("in"),h=document.getElementById("hints");
+Object.keys(C).forEach(function(k){var b=document.createElement("button");b.textContent=k;b.onclick=function(){run(k)};h.appendChild(b)});
+function run(c){c=c.trim().toLowerCase();out.textContent+="\n> "+c+"\n"+(C[c]||"Commande inconnue. Essayez « help ».")}
+inp.addEventListener("keydown",function(e){if(e.key==="Enter"&&inp.value){run(inp.value);inp.value=""}});
+document.getElementById("th").onclick=function(){var r=document.documentElement,d=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;r.dataset.theme=d?"light":"dark"};
+</script>
+</body>
+</html>
